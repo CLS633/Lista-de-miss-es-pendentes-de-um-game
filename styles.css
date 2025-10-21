@@ -1,0 +1,173 @@
+:root {
+  --darkanimated: #2A004E;
+  --darkanimated-purple: #500073;
+  --darkanimated-orange: #C62300;
+  --orange-type-darkanimated: #F14A00;
+
+
+  --dark-dark: #1A3636;
+  --dark-gray: #40534C;
+  --dark-light: #677D6A;
+  --dark-contrast: #D6BD98;
+
+  
+  --bitsand-orange: #FF9B00;
+  --bitsand-yellow: #FFE100;
+  --bitsand-yellow-black: #FFC900;
+  --bitsand-green: #40f10a;
+
+
+  --bit-ocean: #03A6A1;
+  --bit-sand: #FFE3BB;
+  --bit-sand-burned: #FFA673;
+  --bit-orange: #FF4F0F;
+
+  
+  --sky-light-blue: #52D3D8;
+  --sky-mediun-blue: #3887BE;
+  --sky-black-blue: #38419D;
+  --sky-ultrablack-blue: #200E3A;
+
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  color: var(--orange-type-dark);
+}
+
+body {
+  box-sizing: border-box;
+
+ background-color: black;
+}
+
+  main {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    overflow-y: auto;
+  }
+
+  .icon_more {
+    margin-top: 2.4%;
+    font-size: 32px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  .cabecalho_missoes {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 45%;
+    background-color: #2b0263;
+    color: #ffffff;
+    flex-grow: 1;
+  }
+
+  .a_lista {
+    display: flex;
+    flex-grow: 4;
+    flex-flow: column wrap;
+    width: 100%;
+    gap: 10px;
+  }
+
+ul {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  gap: 12%;
+  text-decoration: none;
+  margin-bottom: 50px;
+  margin-left: 10px;
+}
+
+  li {
+    justify-content: center;
+    text-decoration: none;
+    width: 70%;
+    padding: 12px;
+    background-color: #40534C;
+    border: 2px solid #1A3636;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 60vw;
+    height: 70vh;
+    gap: 17%;
+    background-color: #2b0263;
+    color: #ffffff;
+    border: 5px solid blanchedalmond;
+    gap: 10%;
+  }
+
+
+   @media (max-width: 1100px) {
+    .cabecalho_missoes {
+      display: flex;
+      gap: 100px;
+      width: 100%;
+
+      
+    }
+
+   }
+
+
+  @media (max-width: 783px) {
+    
+    .cabecalho_missoes {
+     display: inline;
+     text-align: center;
+    }
+    
+    .container {
+      height: 90%;
+      height: 100%;
+    }
+    h1{
+      font-size: auto;
+      width: 100%;
+      text-align: center;
+    }
+    li {
+      width: 70%;
+    }
+  }
+    @media (max-width: 553px) {
+     .container {
+      width: 100%;
+     }
+     
+      li {
+      
+      width: 82%;
+      font-size: 1rem;
+     }
+     .icon_more {
+      font-size: 30px;
+      text-align: center;
+     }
+     .cabecalho_missoes {
+      display: inline;
+      text-align: center;
+     }
+    }
